@@ -125,9 +125,6 @@ class CalApp(tk.Frame):  # Build GUI input
 run = CalApp(root)
 root.mainloop()
 ```
-### GUI showcase
-
-![GUI showcase](graph/GUI.png)
 
 ### TRMM Data Extraction
 

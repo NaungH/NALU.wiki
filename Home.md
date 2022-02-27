@@ -21,4 +21,5 @@ Therefore, we used Python programming for data extracting and easy understanding
 In order to accomplish these project goals, we used the two different satellites TRMM and APHRODITE. 
 The case study area of this project is Yangon, Myanmar (16.85 latitude, 96.18 Longitude) 
 and observed data from this location is also applied for data analysing from 1997 to 2007. 
-![Yangon,Myanmar](graph/Yangon.png) 
+
+![Yangon,Myanmar](graph/Yangon.png)

@@ -14,10 +14,11 @@ if the user do not use a software for data extracting such as ArcGIS.
 Therefore, we used Python programming for data extracting and easy understanding format. 
 
 
-##Project Goals 
+## Project Goals 
 1. To transfer the satellite data to readable and easily understandable figure and statistic
 2. To learn the accuracy of the satellite data
 
 In order to accomplish these project goals, we used the two different satellites TRMM and APHRODITE. 
 The case study area of this project is Yangon, Myanmar (16.85 latitude, 96.18 Longitude) 
 and observed data from this location is also applied for data analysing from 1997 to 2007. 
+![Yangon,Myanmar](graph/Yangon.png) 

@@ -4,7 +4,7 @@ TRMM (Tropical Rainfall Measuring Mission) and
 APHRODITE (Asian Precipitation Highly Resolved Observational Data Integration towards Evaluation) 
 are the two different satellites which can give the precipitation data, runoff data 
 and elevation data for all over the world.
-Since the data from satellite are giving for whole area of world, there may have ome errors for small area.
+Since the data from satellite are giving for whole area of the world, there may have some errors for small area.
 Thus, precipitation data error analysing and calibration the satellite data by comparing with 
 observed precipitation data are performed in this project by using Python programming. 
 
@@ -15,7 +15,7 @@ Therefore, we used Python programming for data extracting and easy understanding
 
 
 ## Project Goals 
-1. To transfer the satellite data to readable and easily understandable figure and statistic
+1. To transfer the satellite data to readable and easily understandable figures and statistic
 2. To learn the accuracy of the satellite data
 
 In order to accomplish these project goals, we used the two different satellites TRMM and APHRODITE. 

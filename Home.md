@@ -22,4 +22,5 @@ In order to accomplish these project goals, we used the two different satellites
 The case study area of this project is Yangon, Myanmar (16.85 latitude, 96.18 Longitude) 
 and observed data from this location is also applied for data analysing from 1997 to 2007. 
 
-![Yangon,Myanmar](graph/Yangon.png)
+![Yangon](https://user-images.githubusercontent.com/92849430/155893669-972bcf12-1e0c-4d4d-830c-0386998bf1ea.png)
+

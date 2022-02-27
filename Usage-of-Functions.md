@@ -129,7 +129,7 @@ root.mainloop()
 
 ![GUI showcase](graph/GUI.png)
 
-## TRMM Data Extraction
+### TRMM Data Extraction
 
 We use the xarray package to extract the NetCDF file into pandas dataframe by specific location. 
 We create the class to store the data from trmm satellite and 
@@ -142,7 +142,7 @@ The format of the NetCDF file of APHRODITE satellite is different from TRMM sate
 we need to use the different code for data extraction. 
 We save the data into csv file since the downloaded satellite data given daily values.
 
-## Observed Data
+### Observed Data
 We import the observed data (xlsx file) and change the data into same format with satellite data. 
 ```python
 import numpy as np
@@ -248,7 +248,7 @@ class Observed:  # create observed class to store the observed data
 
 
 ```
-## Line Graph
+### Line Graph
 We import the matplotlib.pyplot as plt to create the line graph for comparison of satellite data and observed data. 
 ```python
 import matplotlib.pyplot as plt
@@ -264,7 +264,7 @@ def line_graph(x, a, t, o, ty):  # plot monthly precipitation line graph from 3 
     plt.legend()
     plt.show()
 ```
-## Scatter Plot Chart 
+### Scatter Plot Chart 
 We use the sklearn.metrics to calculate r2 score on our plot charts.
 For the plotting, use matplotlib.pyplot simply.
 We create the empty list to store slope and intercept of the original data for calibration. 
@@ -304,7 +304,7 @@ def scatter_plot(a, t, o):
     plt.show()
     return value
 ```
-## Calibration
+### Calibration
 We import the slope and intercept value from previous stage to do the calibration, 
 and we create the line graphs and scatter plot charts with calibrated data.
 ```python

@@ -1,5 +1,4 @@
-# Satellite_Precipitation_Data_Analysis_Python
-## Satellite Data
+# Satellite Data
 TRMM (Tropical Rainfall Measuring Mission) and 
 APHRODITE (Asian Precipitation Highly Resolved Observational Data Integration towards Evaluation) 
 are the two different satellites which can give the precipitation data, runoff data 
